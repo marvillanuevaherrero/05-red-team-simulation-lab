@@ -1,5 +1,7 @@
 # Red Team Simulation Lab
 
+[![Lab validation](https://github.com/marvillanuevaherrero/05-red-team-simulation-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/marvillanuevaherrero/05-red-team-simulation-lab/actions/workflows/ci.yml)
+
 An authorized, offline adversary-emulation planning and telemetry simulation lab. Models a scenario using MITRE ATT&CK technique labels and produces a reproducible synthetic event sequence, evidence hashes and detection objectives.
 
 **Author:** Mar Villanueva Herrero · Cybersecurity engineering portfolio
@@ -58,9 +60,6 @@ This is a non-operational tabletop/purple-team telemetry simulator. No command e
 
 The tracked sample artifacts can be regenerated using the commands above. Keep any real evidence out of public Git history. Do not publish identifying logs, credentials or customer information. The tests verify the implemented behavior, not an external environment.
 
-## Suggested GitHub topics
-
-mitre-attack, security-lab, adversary-emulation, telemetry
 
 ## License
 
