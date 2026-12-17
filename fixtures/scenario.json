@@ -1,0 +1,48 @@
+{
+  "exercise": "RT-LAB-01",
+  "start": "2026-12-17T09:00:00+00:00",
+  "steps": [
+    {
+      "id": "S01",
+      "offset_seconds": 0,
+      "technique": "T1078",
+      "host": "WS01.lab.test",
+      "event": "auth_success",
+      "details": {
+        "account_class": "test-user",
+        "source_zone": "lab"
+      }
+    },
+    {
+      "id": "S02",
+      "offset_seconds": 60,
+      "technique": "T1087",
+      "host": "WS01.lab.test",
+      "event": "directory_query_marker",
+      "details": {
+        "query_class": "account-enumeration-marker"
+      }
+    },
+    {
+      "id": "S03",
+      "offset_seconds": 120,
+      "technique": "T1059",
+      "host": "WS01.lab.test",
+      "event": "process_marker",
+      "details": {
+        "process_class": "script-interpreter-marker"
+      }
+    },
+    {
+      "id": "S04",
+      "offset_seconds": 180,
+      "technique": "T1110",
+      "host": "DC01.lab.test",
+      "event": "auth_failure_marker",
+      "details": {
+        "attempt_count": 5,
+        "account_class": "test-user"
+      }
+    }
+  ]
+}

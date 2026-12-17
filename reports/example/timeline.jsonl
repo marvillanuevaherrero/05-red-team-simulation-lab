@@ -1,0 +1,4 @@
+{"details": {"account_class": "test-user", "source_zone": "lab"}, "event": "auth_success", "exercise": "RT-LAB-01", "host": "WS01.lab.test", "step": "S01", "synthetic": true, "technique": "T1078", "timestamp": "2026-12-17T09:00:00+00:00"}
+{"details": {"query_class": "account-enumeration-marker"}, "event": "directory_query_marker", "exercise": "RT-LAB-01", "host": "WS01.lab.test", "step": "S02", "synthetic": true, "technique": "T1087", "timestamp": "2026-12-17T09:01:00+00:00"}
+{"details": {"process_class": "script-interpreter-marker"}, "event": "process_marker", "exercise": "RT-LAB-01", "host": "WS01.lab.test", "step": "S03", "synthetic": true, "technique": "T1059", "timestamp": "2026-12-17T09:02:00+00:00"}
+{"details": {"account_class": "test-user", "attempt_count": 5}, "event": "auth_failure_marker", "exercise": "RT-LAB-01", "host": "DC01.lab.test", "step": "S04", "synthetic": true, "technique": "T1110", "timestamp": "2026-12-17T09:03:00+00:00"}

@@ -1,0 +1,12 @@
+{
+  "exercise": "RT-LAB-01",
+  "event_count": 4,
+  "timeline_sha256": "e5e578af9993d63d5198bee995baf325df061c8553d4cf38c67bba9b1adb2261",
+  "mode": "synthetic telemetry only",
+  "techniques": [
+    "T1059",
+    "T1078",
+    "T1087",
+    "T1110"
+  ]
+}
